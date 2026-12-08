@@ -1,5 +1,4 @@
 # EXPERIMENT: INTERFACING A 16×2 LCD WITH ARDUINO USING AN I2C MODULE FOR SENSOR DATA DISPLAY
-
 ## AIM
 
 To interface a **16×2 LCD display with Arduino UNO using an I2C module** and display **temperature and humidity values obtained from a DHT11 sensor**.
